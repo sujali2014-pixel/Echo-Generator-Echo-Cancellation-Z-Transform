@@ -218,5 +218,5 @@ Seluruh parameter utama terpusat pada **Sel 1**:
 
 ## Anggota Kelompok
 1. **Fakhri Naufal Rizq** — NIM: `25031554202` *(S1 Sains Data, Universitas Negeri Surabaya)*
-2. **Nama Mahasiswa 2** — NIM: `25031554232`
-3. **Nama Mahasiswa 3** — NIM: `25031554271`
+2. **Akhmad Ramadhani** — NIM: `25031554232`
+3. **Muhammad Hadi Lesmana** — NIM: `25031554271`
